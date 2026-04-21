@@ -1,0 +1,56 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-deep: #050608;
+  --bg: #080a0d;
+  --bg-elevated: #0d1016;
+  --surface: #10141c;
+  --surface-2: #151a24;
+  --surface-glass: rgba(16, 20, 28, 0.72);
+  --border: rgba(56, 189, 248, 0.12);
+  --border-strong: rgba(94, 234, 212, 0.2);
+  --text: #e6edf3;
+  --text-dim: #8b9cb3;
+  --muted: #6b7c93;
+  --accent: #22d3ee;
+  --accent-dim: rgba(34, 211, 238, 0.15);
+  --accent-glow: rgba(34, 211, 238, 0.25);
+  --critical: #f87171;
+  --critical-bg: rgba(248, 113, 113, 0.12);
+  --high: #fb923c;
+  --high-bg: rgba(251, 146, 60, 0.12);
+  --medium: #fbbf24;
+  --medium-bg: rgba(251, 191, 36, 0.1);
+  --low: #38bdf8;
+  --low-bg: rgba(56, 189, 248, 0.1);
+  --grid-line: rgba(34, 211, 238, 0.04);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow-deep: 0 24px 80px rgba(0, 0, 0, 0.55);
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background-color: var(--bg-deep);
+  background-image: linear-gradient(180deg, var(--bg-deep) 0%, var(--bg) 40%, #0a0c10 100%),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(var(--grid-line) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+  background-position: 0 0, 0 0, 0 0;
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
