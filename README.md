@@ -21,12 +21,12 @@ using Claude AI to detect threats, anomalies, and suspicious patterns.
 - **Framework:** MITRE ATT&CK
 
 ## 🖥️ Run Locally
-git clone https://github.com/YOUR_USERNAME/log-anomaly-detector
-cd log-anomaly-detector
-cp .env.example .env
+- git clone https://github.com/YOUR_USERNAME/log-anomaly-detector
+- cd log-anomaly-detector
+- cp .env.example .env
 # Add your ANTHROPIC_API_KEY to .env
-npm install
-npm run dev
+- npm install
+- npm run dev
 
 ## 📸 Screenshots
 <img width="1483" height="902" alt="image" src="https://github.com/user-attachments/assets/434ea4d9-6caf-44db-9332-5c3684f5e537" />
